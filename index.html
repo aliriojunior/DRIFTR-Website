@@ -32,6 +32,8 @@
         <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language.label">
           <button type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button><span aria-hidden="true">|</span><button type="button" data-language="pt-BR" aria-pressed="false" aria-label="Português do Brasil">PT</button>
         </div>
+        <a class="nav-account" href="https://account.getdriftr.com/signin" data-i18n="nav.signIn">Sign in</a>
+        <a class="nav-account" href="https://account.getdriftr.com/signup" data-i18n="nav.createAccount">Create account</a>
         <a class="button button-small" href="#download" data-i18n="nav.download">Download</a>
       </nav>
     </div>
@@ -105,13 +107,27 @@
 
     <section class="pricing section" id="pricing" aria-labelledby="pricing-title">
       <div class="shell">
-        <div class="section-heading reveal"><div><p class="eyebrow" data-i18n="pricing.eyebrow">Simple pricing</p><h2 id="pricing-title"><span data-i18n="pricing.title1">Pick your</span><br><em data-i18n="pricing.title2">pace.</em></h2></div><p data-i18n="pricing.description">One device. No invented extras. Choose the session count and billing rhythm that fit you.</p></div>
+        <div class="section-heading reveal"><div><p class="eyebrow" data-i18n="pricing.eyebrow">Simple pricing</p><h2 id="pricing-title"><span data-i18n="pricing.title1">Pick your</span><br><em data-i18n="pricing.title2">pace.</em></h2></div><p data-i18n="pricing.description">Choose the session limit and billing option that fit your setup.</p></div>
         <div class="pricing-grid">
           <article class="price-card reveal"><p class="plan" data-i18n="pricing.free">Free</p><div class="price"><span>$</span>0</div><p class="billing" data-i18n="pricing.noCharge">No charge</p><ul><li data-i18n="common.oneSession">1 session</li><li data-i18n="common.oneDevice">1 device</li></ul><a class="button button-ghost" href="https://github.com/aliriojunior/DRIFTR/releases/download/v2.0.0-rc.1/DRIFTR-Setup-2.0.0-rc.1.exe" data-i18n="pricing.downloadFree">Download free</a></article>
-          <article class="price-card reveal"><p class="plan" data-i18n="pricing.monthly">Pro monthly</p><div class="price price-brl"><span>R$</span>9,90</div><p class="billing" data-i18n="pricing.perMonth">per month</p><ul><li data-i18n="common.upToFour">Up to 4 sessions</li><li data-i18n="common.oneDevice">1 device</li></ul><button class="button button-ghost" type="button" disabled data-i18n="pricing.availableInApp">Available in the app</button></article>
-          <article class="price-card price-featured reveal"><span class="best-value" data-i18n="pricing.bestValue">Best value</span><p class="plan" data-i18n="pricing.annual">Pro annual</p><div class="price price-brl"><span>R$</span>99</div><p class="billing" data-i18n="pricing.perYear">per year</p><ul><li data-i18n="common.upToFour">Up to 4 sessions</li><li data-i18n="common.oneDevice">1 device</li></ul><p class="saving" data-i18n="pricing.saving">Save R$ 19,80 vs. monthly</p><button class="button" type="button" disabled data-i18n="pricing.availableInApp">Available in the app</button></article>
+          <article class="price-card reveal"><p class="plan" data-i18n="pricing.monthly">Pro monthly</p><div class="price price-brl"><span>R$</span>9,90</div><p class="billing" data-i18n="pricing.perMonth">per month</p><ul><li data-i18n="common.upToFour">Up to 4 sessions</li><li data-i18n="common.oneDevice">1 device</li></ul><a class="button button-ghost" href="https://account.getdriftr.com/account/#billing" data-i18n="pricing.getPro">Get Pro</a></article>
+          <article class="price-card price-featured reveal"><span class="best-value" data-i18n="pricing.bestValue">Best value</span><p class="plan" data-i18n="pricing.annual">Pro annual</p><div class="price price-brl"><span>R$</span>99</div><p class="billing" data-i18n="pricing.perYear">per year</p><ul><li data-i18n="common.upToFour">Up to 4 sessions</li><li data-i18n="common.oneDevice">1 device</li></ul><p class="saving" data-i18n="pricing.saving">Save R$ 19,80 vs. monthly</p><a class="button" href="https://account.getdriftr.com/account/#billing" data-i18n="pricing.getPro">Get Pro</a></article>
+          <article class="price-card price-ultra reveal" aria-labelledby="ultra-plan">
+            <p class="plan" id="ultra-plan" data-i18n="pricing.ultra">ULTRA monthly</p>
+            <div class="price price-brl"><span>R$</span>20,00</div>
+            <p class="billing" data-i18n="pricing.perMonth">per month</p>
+            <ul>
+              <li data-i18n="pricing.ultraSessions">Up to 16 concurrent sessions</li>
+              <li data-i18n="common.oneDevice">1 device</li>
+              <li data-i18n="pricing.ultraSmallLayouts">SOLO, both DUO orientations, all THREE layouts and QUAD</li>
+              <li data-i18n="pricing.ultraLargeLayouts">SIX (3×2), EIGHT (4×2), NINE (3×3), TWELVE (4×3) and SIXTEEN (4×4)</li>
+            </ul>
+            <p class="ultra-availability" data-i18n="pricing.ultraUnavailable">ULTRA checkout is closed</p>
+          </article>
         </div>
+        <p class="price-note reveal" data-i18n="pricing.upcoming">Planned for DRIFTR 2.0: dynamic multi-account grids, a game library, favorites, workspaces and Resource Manager. Manage your account and linked computer on the website.</p>
         <p class="price-note reveal" data-i18n="pricing.note">Annual comparison: 12 × R$ 9,90 = R$ 118,80. Annual plan = R$ 99,00.</p>
+        <p class="price-note reveal" data-i18n="pricing.checkoutNote">Buy Pro on the website or in the app, by card subscription or one-time PIX payment where available. The final price is always shown on Stripe's secure checkout before you pay.</p>
       </div>
     </section>
 
@@ -135,6 +151,15 @@
           </dl>
           <a class="release-button" href="https://github.com/aliriojunior/DRIFTR/releases/download/v2.0.0-rc.1/DRIFTR-Setup-2.0.0-rc.1.exe"><span class="release-button-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 18v2h14v-2"/></svg></span><strong class="release-button-label" data-i18n="download.cta">Download</strong></a>
         </div>
+        <details class="release-details">
+          <summary id="download-release-details" data-i18n="download.instructions">Installation and verification</summary>
+          <p data-i18n="download.requirements">Requires Windows 10 or 11 (64-bit) and the Microsoft Edge WebView2 Evergreen Runtime.</p>
+          <p data-i18n="download.install">Download and run the installer. To upgrade an existing public installation, close DRIFTR first and run the installer in place.</p>
+          <p><a href="https://github.com/aliriojunior/DRIFTR/releases/tag/v2.0.0-rc.1" data-i18n="download.releaseNotes">Version 2.0.0-rc.1 release notes</a></p>
+          <p data-i18n="download.verify">Before running the installer, open PowerShell in the download folder. Run this command and compare the result with the published SHA-256 below.</p>
+          <code>Get-FileHash -LiteralPath .\DRIFTR-Setup-2.0.0-rc.1.exe -Algorithm SHA256</code>
+          <code>6D28289DCBA663D014935AE638A9E32F8D3D1A123784F7E6FCB87A20921E3BAB</code>
+        </details>
       </div>
     </section>
   </main>
