@@ -1,8 +1,8 @@
 {
-  "version": "2.1.1",
-  "tag": "v2.1.1",
-  "installer": "DRIFTR-Setup-2.1.1.exe",
-  "downloadUrl": "https://github.com/aliriojunior/DRIFTR/releases/download/v2.1.1/DRIFTR-Setup-2.1.1.exe",
-  "releaseNotesUrl": "https://github.com/aliriojunior/DRIFTR/releases/tag/v2.1.1",
-  "sha256": "4CD5D2053104D6FF603E1800BE01F35BF1092568EF0C9A78D17CCFE105DC9D36"
+  "version": "2.2.0",
+  "tag": "v2.2.0",
+  "installer": "DRIFTR-Setup-2.2.0.exe",
+  "downloadUrl": "https://github.com/aliriojunior/DRIFTR/releases/download/v2.2.0/DRIFTR-Setup-2.2.0.exe",
+  "releaseNotesUrl": "https://github.com/aliriojunior/DRIFTR/releases/tag/v2.2.0",
+  "sha256": "3F53D60EED8ED0EAA9083FCDE3D7FAC930A3AA7D1518D70892F800FED58ABD25"
 }
