@@ -11,8 +11,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getdriftr.com/">
   <link rel="icon" href="favicon.ico">
-  <link rel="stylesheet" href="styles.css?v=2.1.1">
-  <script src="script.js?v=2.1.1" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2.1.1-pricing">
+  <script src="script.js?v=2.1.1-pricing" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
@@ -107,32 +107,104 @@
       </div>
     </section>
 
-    <section class="pricing section" id="pricing" aria-labelledby="pricing-title">
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-title" data-pricing data-billing="monthly" data-payment="card">
       <div class="shell">
-        <div class="section-heading reveal"><div><p class="eyebrow" data-i18n="pricing.eyebrow">Simple pricing</p><h2 id="pricing-title"><span data-i18n="pricing.title1">Pick your</span><br><em data-i18n="pricing.title2">pace.</em></h2></div><p data-i18n="pricing.description">Choose the session limit and billing option that fit your setup.</p></div>
-        <div class="pricing-grid">
-          <article class="price-card reveal"><p class="plan" data-i18n="pricing.free">Free</p><div class="price"><span>$</span>0</div><p class="billing" data-i18n="pricing.noCharge">No charge</p><ul><li data-i18n="common.oneSession">1 session</li><li data-i18n="common.oneDevice">1 device</li></ul><a class="button button-ghost" href="https://github.com/aliriojunior/DRIFTR/releases/download/v2.1.1/DRIFTR-Setup-2.1.1.exe" data-i18n="pricing.downloadFree">Download free</a></article>
-          <article class="price-card reveal"><p class="plan" data-i18n="pricing.monthly">Pro monthly</p><div class="price price-brl"><span>R$</span>9,90</div><p class="billing" data-i18n="pricing.perMonth">per month</p><ul><li data-i18n="common.upToFour">Up to 4 sessions</li><li data-i18n="common.oneDevice">1 device</li></ul><a class="button button-ghost" href="https://account.getdriftr.com/account/#billing" data-i18n="pricing.getPro">Get Pro</a></article>
-          <article class="price-card price-featured reveal"><span class="best-value" data-i18n="pricing.bestValue">Best value</span><p class="plan" data-i18n="pricing.annual">Pro annual</p><div class="price price-brl"><span>R$</span>99</div><p class="billing" data-i18n="pricing.perYear">per year</p><ul><li data-i18n="common.upToFour">Up to 4 sessions</li><li data-i18n="common.oneDevice">1 device</li></ul><p class="saving" data-i18n="pricing.saving">Save R$ 19,80 vs. monthly</p><a class="button" href="https://account.getdriftr.com/account/#billing" data-i18n="pricing.getPro">Get Pro</a></article>
-          <article class="price-card price-ultra reveal" aria-labelledby="ultra-plan">
-            <p class="plan" id="ultra-plan" data-i18n="pricing.ultra">ULTRA</p>
-            <div class="price price-brl"><span>R$</span>20,00</div>
-            <p class="billing" data-i18n="pricing.perMonth">per month</p>
-            <ul>
-              <li data-i18n="pricing.ultraAnnual">Or R$ 200,00 per year by card</li>
-              <li data-i18n="pricing.ultraPix">Or PIX, one-time: R$ 20,00 for 30 days or R$ 199,00 for 365 days</li>
-              <li data-i18n="pricing.ultraSessions">Up to 16 concurrent sessions</li>
-              <li data-i18n="common.oneDevice">1 device</li>
-              <li data-i18n="pricing.ultraSmallLayouts">SOLO, both DUO orientations, all THREE layouts and QUAD</li>
-              <li data-i18n="pricing.ultraLargeLayouts">SIX (3×2), EIGHT (4×2), NINE (3×3), TWELVE (4×3) and SIXTEEN (4×4)</li>
-              <li data-i18n="pricing.ultraRequires">Requires DRIFTR 2.0 or later</li>
-            </ul>
-            <a class="button button-ghost" href="https://account.getdriftr.com/account/#billing" data-i18n="pricing.getUltra">Get ULTRA</a>
+        <div class="section-heading reveal"><div><p class="eyebrow" data-i18n="pricing.eyebrow">Simple pricing</p><h2 id="pricing-title"><span data-i18n="pricing.title1">Pick your</span><br><em data-i18n="pricing.title2">pace.</em></h2></div><p data-i18n="pricing.description">Choose how many sessions you run at once, then pay by card subscription or one-time PIX.</p></div>
+        <div class="pricing-controls reveal" data-pricing-controls hidden>
+          <fieldset class="segmented">
+            <legend data-i18n="pricing.billingLegend">Billing</legend>
+            <div class="segmented-options">
+              <label><input type="radio" name="pricing-billing" value="monthly" checked><span data-i18n="pricing.monthly">Monthly</span></label>
+              <label><input type="radio" name="pricing-billing" value="annual"><span data-i18n="pricing.annual">Annual</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="segmented">
+            <legend data-i18n="pricing.paymentLegend">Payment</legend>
+            <div class="segmented-options">
+              <label><input type="radio" name="pricing-payment" value="card" checked><span data-i18n="pricing.card">Credit card</span></label>
+              <label><input type="radio" name="pricing-payment" value="pix"><span data-i18n="pricing.pix">PIX</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <p class="sr-only" aria-live="polite" data-pricing-status></p>
+        <div class="plans">
+          <article class="plan-card plan-free reveal" aria-labelledby="plan-free-name">
+            <div class="plan-head"><h3 class="plan-name" id="plan-free-name" data-i18n="pricing.free">Free</h3><span class="plan-cells plan-cells-1" aria-hidden="true"><i></i></span></div>
+            <p class="plan-sessions"><strong>1</strong> <span data-i18n="pricing.sessionOne">session at a time</span></p>
+            <div class="plan-price"><p class="plan-amount"><span class="price price-brl"><span>R$</span>0</span> <span class="billing" data-i18n="pricing.noCharge">No charge</span></p></div>
+            <p class="plan-method"><span class="method-tag method-free" data-i18n="pricing.methodFree">No card or PIX needed</span></p>
+            <p class="plan-value"><span data-i18n="pricing.freeValue">Free for as long as you like</span></p>
+            <p class="plan-saving" aria-hidden="true"></p>
+            <ul class="plan-features"><li data-i18n="common.oneDevice">1 device</li><li data-i18n="pricing.layoutsFree">SOLO layout</li></ul>
+            <div class="plan-cta"><a class="button button-ghost" href="https://github.com/aliriojunior/DRIFTR/releases/download/v2.1.1/DRIFTR-Setup-2.1.1.exe" data-i18n="pricing.downloadFree">Download free</a></div>
+          </article>
+          <article class="plan-card plan-pro reveal" aria-labelledby="plan-pro-name">
+            <div class="plan-head"><h3 class="plan-name" id="plan-pro-name">PRO</h3><span class="plan-cells plan-cells-4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+            <p class="plan-sessions"><strong>4</strong> <span data-i18n="pricing.sessionsAtOnce">sessions at once</span></p>
+            <div class="plan-price">
+              <p class="plan-amount" data-when-billing="monthly" data-when-payment="card"><span class="price price-brl"><span>R$</span>9,90</span> <span class="billing" data-i18n="pricing.perMonth">per month</span></p>
+              <p class="plan-amount" data-when-billing="annual" data-when-payment="card"><span class="price price-brl"><span>R$</span>99</span> <span class="billing" data-i18n="pricing.perYear">per year</span></p>
+              <p class="plan-amount" data-when-billing="monthly" data-when-payment="pix"><span class="price price-brl"><span>R$</span>9,90</span> <span class="billing" data-i18n="pricing.for30">for 30 days</span></p>
+              <p class="plan-amount" data-when-billing="annual" data-when-payment="pix"><span class="price price-brl"><span>R$</span>99</span> <span class="billing" data-i18n="pricing.for365">for 365 days</span></p>
+            </div>
+            <p class="plan-method"><span class="method-tag method-card" data-when-payment="card" data-i18n="pricing.methodCard">Recurring card subscription · cancel anytime</span><span class="method-tag method-pix" data-when-payment="pix" data-i18n="pricing.methodPix">One-time PIX payment · no automatic renewal</span></p>
+            <p class="plan-value">
+              <span data-when-billing="monthly" data-when-payment="card">≈ R$ 2,48 <span data-i18n="pricing.perSessionMonth">per session per month</span></span>
+              <span data-when-billing="annual" data-when-payment="card">R$ 24,75 <span data-i18n="pricing.perSessionYear">per session per year</span></span>
+              <span data-when-billing="monthly" data-when-payment="pix">≈ R$ 2,48 <span data-i18n="pricing.perSession30">per session for 30 days</span></span>
+              <span data-when-billing="annual" data-when-payment="pix">R$ 24,75 <span data-i18n="pricing.perSession365">per session for 365 days</span></span>
+            </p>
+            <p class="plan-saving">
+              <span data-when-billing="monthly" data-when-payment="card"><span data-i18n="pricing.switchAnnual">Switch to annual and save</span> R$ 19,80</span>
+              <span data-when-billing="annual" data-when-payment="card"><span data-i18n="pricing.save">Save</span> R$ 19,80 <span data-i18n="pricing.vsMonthly">vs. 12 monthly payments</span></span>
+              <span data-when-billing="monthly" data-when-payment="pix"><span data-i18n="pricing.switchAnnual">Switch to annual and save</span> R$ 19,80</span>
+              <span data-when-billing="annual" data-when-payment="pix"><span data-i18n="pricing.save">Save</span> R$ 19,80 <span data-i18n="pricing.vs30Days">vs. twelve 30-day payments</span></span>
+            </p>
+            <ul class="plan-features"><li data-i18n="common.oneDevice">1 device</li><li data-i18n="pricing.layoutsPro">SOLO, DUO, THREE and QUAD layouts</li></ul>
+            <div class="plan-cta">
+              <a class="button" data-when-billing="monthly" data-when-payment="card" data-offer="PRO_MONTHLY" href="https://account.getdriftr.com/account/?offer=PRO_MONTHLY#billing" data-i18n="pricing.getPro">Get PRO</a>
+              <a class="button" data-when-billing="annual" data-when-payment="card" data-offer="PRO_ANNUAL" href="https://account.getdriftr.com/account/?offer=PRO_ANNUAL#billing" data-i18n="pricing.getPro">Get PRO</a>
+              <a class="button" data-when-billing="monthly" data-when-payment="pix" data-offer="PRO_30_DAYS" href="https://account.getdriftr.com/account/?offer=PRO_30_DAYS#billing" data-i18n="pricing.getPro">Get PRO</a>
+              <a class="button" data-when-billing="annual" data-when-payment="pix" data-offer="PRO_365_DAYS" href="https://account.getdriftr.com/account/?offer=PRO_365_DAYS#billing" data-i18n="pricing.getPro">Get PRO</a>
+            </div>
+          </article>
+          <article class="plan-card plan-ultra reveal" aria-labelledby="plan-ultra-name">
+            <span class="plan-badge" data-i18n="pricing.bestValue">Best value per session</span>
+            <div class="plan-head"><h3 class="plan-name" id="plan-ultra-name">ULTRA</h3><span class="plan-cells plan-cells-16" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+            <p class="plan-sessions"><strong>16</strong> <span data-i18n="pricing.sessionsAtOnce">sessions at once</span></p>
+            <div class="plan-price">
+              <p class="plan-amount" data-when-billing="monthly" data-when-payment="card"><span class="price price-brl"><span>R$</span>20</span> <span class="billing" data-i18n="pricing.perMonth">per month</span></p>
+              <p class="plan-amount" data-when-billing="annual" data-when-payment="card"><span class="price price-brl"><span>R$</span>200</span> <span class="billing" data-i18n="pricing.perYear">per year</span></p>
+              <p class="plan-amount" data-when-billing="monthly" data-when-payment="pix"><span class="price price-brl"><span>R$</span>20</span> <span class="billing" data-i18n="pricing.for30">for 30 days</span></p>
+              <p class="plan-amount" data-when-billing="annual" data-when-payment="pix"><span class="price price-brl"><span>R$</span>199</span> <span class="billing" data-i18n="pricing.for365">for 365 days</span></p>
+            </div>
+            <p class="plan-method"><span class="method-tag method-card" data-when-payment="card" data-i18n="pricing.methodCard">Recurring card subscription · cancel anytime</span><span class="method-tag method-pix" data-when-payment="pix" data-i18n="pricing.methodPix">One-time PIX payment · no automatic renewal</span></p>
+            <p class="plan-value">
+              <span data-when-billing="monthly" data-when-payment="card">R$ 1,25 <span data-i18n="pricing.perSessionMonth">per session per month</span></span>
+              <span data-when-billing="annual" data-when-payment="card">R$ 12,50 <span data-i18n="pricing.perSessionYear">per session per year</span></span>
+              <span data-when-billing="monthly" data-when-payment="pix">R$ 1,25 <span data-i18n="pricing.perSession30">per session for 30 days</span></span>
+              <span data-when-billing="annual" data-when-payment="pix">≈ R$ 12,44 <span data-i18n="pricing.perSession365">per session for 365 days</span></span>
+            </p>
+            <p class="plan-saving">
+              <span data-when-billing="monthly" data-when-payment="card"><span data-i18n="pricing.switchAnnual">Switch to annual and save</span> R$ 40</span>
+              <span data-when-billing="annual" data-when-payment="card"><span data-i18n="pricing.save">Save</span> R$ 40 <span data-i18n="pricing.vsMonthly">vs. 12 monthly payments</span></span>
+              <span data-when-billing="monthly" data-when-payment="pix"><span data-i18n="pricing.switchAnnual">Switch to annual and save</span> R$ 41</span>
+              <span data-when-billing="annual" data-when-payment="pix"><span data-i18n="pricing.save">Save</span> R$ 41 <span data-i18n="pricing.vs30Days">vs. twelve 30-day payments</span></span>
+            </p>
+            <ul class="plan-features"><li data-i18n="common.oneDevice">1 device</li><li data-i18n="pricing.layoutsUltra">Every layout, up to SIXTEEN (4×4)</li></ul>
+            <div class="plan-cta">
+              <a class="button button-ultra" data-when-billing="monthly" data-when-payment="card" data-offer="ULTRA_MONTHLY" href="https://account.getdriftr.com/account/?offer=ULTRA_MONTHLY#billing" data-i18n="pricing.getUltra">Get ULTRA</a>
+              <a class="button button-ultra" data-when-billing="annual" data-when-payment="card" data-offer="ULTRA_ANNUAL" href="https://account.getdriftr.com/account/?offer=ULTRA_ANNUAL#billing" data-i18n="pricing.getUltra">Get ULTRA</a>
+              <a class="button button-ultra" data-when-billing="monthly" data-when-payment="pix" data-offer="ULTRA_30_DAYS" href="https://account.getdriftr.com/account/?offer=ULTRA_30_DAYS#billing" data-i18n="pricing.getUltra">Get ULTRA</a>
+              <a class="button button-ultra" data-when-billing="annual" data-when-payment="pix" data-offer="ULTRA_365_DAYS" href="https://account.getdriftr.com/account/?offer=ULTRA_365_DAYS#billing" data-i18n="pricing.getUltra">Get ULTRA</a>
+            </div>
           </article>
         </div>
-        <p class="price-note reveal" data-i18n="pricing.upcoming">Included since DRIFTR 2.0: dynamic multi-account grids, a game library, favorites, workspaces and Resource Manager. Manage your account and linked computer on the website.</p>
-        <p class="price-note reveal" data-i18n="pricing.note">Annual comparison: 12 × R$ 9,90 = R$ 118,80. Annual plan = R$ 99,00.</p>
-        <p class="price-note reveal" data-i18n="pricing.checkoutNote">Buy Pro on the website or in the app, by card subscription or one-time PIX payment where available. ULTRA is sold on the website only, as a monthly or annual card subscription or a one-time PIX payment for 30 or 365 days. The final price is always shown on Stripe's secure checkout before you pay.</p>
+        <div class="plan-included reveal">
+          <p data-i18n="pricing.includedTitle">Included in every plan</p>
+          <ul><li data-i18n="pricing.includedLibrary">Game Library</li><li data-i18n="pricing.includedResources">Resource Manager</li><li data-i18n="pricing.includedMemory">Memory optimization</li></ul>
+        </div>
+        <p class="price-note reveal" data-i18n="pricing.checkoutNote">Card plans are recurring subscriptions that renew every month or year until you cancel in your account. PIX is a one-time payment for 30 or 365 days and never renews on its own. Buy PRO on the website or in the app; ULTRA is sold on the website only and requires DRIFTR 2.0 or later. The final price is always shown on Stripe's secure checkout before you pay.</p>
       </div>
     </section>
 
