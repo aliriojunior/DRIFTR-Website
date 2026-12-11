@@ -200,6 +200,9 @@ h1 em, h2 em { color: var(--blue-bright); font-style: normal; font-weight: 300; 
 .feature-card:nth-child(2), .layout-item:nth-child(2), .price-card:nth-child(2) { transition-delay: .08s; }
 .feature-card:nth-child(3), .layout-item:nth-child(3), .price-card:nth-child(3) { transition-delay: .16s; }
 .feature-card:nth-child(4) { transition-delay: .24s; }
+.feature-card.feature-wide { grid-column: 1 / -1; min-height: 0; display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: start; }
+.feature-card.feature-wide p:last-child { max-width: 72ch; }
+.feature-card .feature-tag { margin: 0 0 8px; color: var(--blue); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
 
 /* Legal pages */
 .legal-page { background: radial-gradient(circle at 18% 5%, rgba(44, 150, 216, .12), transparent 26%), var(--ink); }
