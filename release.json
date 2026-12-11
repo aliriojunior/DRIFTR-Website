@@ -1,0 +1,8 @@
+{
+  "version": "2.0.1",
+  "tag": "v2.0.1",
+  "installer": "DRIFTR-Setup-2.0.1.exe",
+  "downloadUrl": "https://github.com/aliriojunior/DRIFTR/releases/download/v2.0.1/DRIFTR-Setup-2.0.1.exe",
+  "releaseNotesUrl": "https://github.com/aliriojunior/DRIFTR/releases/tag/v2.0.1",
+  "sha256": "FFC817C64267FAAF18DCCFF27C01929AF723AAC0A86651A857ADCD19447494A6"
+}
